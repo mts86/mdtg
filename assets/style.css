@@ -8,3 +8,19 @@ section{padding:86px 0}.section-top{display:flex;align-items:end;justify-content
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.research-card,.btn{transition:none}}
 
 .paper h3 span{color:var(--muted);font-size:.78rem;font-weight:500;white-space:nowrap}
+
+/* Student recruitment: conspicuous entry point and links within the student section. */
+.hero .btn-student{background:#fff0d4;border-color:#f7cd86;color:#493419;gap:10px}
+.hero .btn-student:hover{background:#ffdfab;border-color:#ffdfab}
+.hero .btn-student span,.btn-visit span,.feature-link span{font-size:1.12em;line-height:1;flex-shrink:0}
+.student .student-visit{border-top:1px solid var(--line);margin-top:25px;padding-top:19px}
+.student .student-visit p{margin-top:0;font-size:.94rem}
+.btn-visit{background:var(--teal);color:#fff;gap:10px;margin-top:14px;text-align:center}
+.btn-visit:hover{background:#086b70}
+.feature-link{display:inline-block;margin-top:10px;color:var(--teal);font-size:.86rem;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.feature-link:hover{color:var(--navy)}
+@media(max-width:600px){
+  .hero .actions{align-items:flex-start}
+  .hero .btn-student{min-height:48px}
+  .student .student-visit{margin-top:20px;padding-top:16px}
+}
